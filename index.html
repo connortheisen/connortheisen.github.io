@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connor Theisen · Mechanical Engineering</title>
+  <link rel="stylesheet" href="style.css?v=6" />
+</head>
+<body>
+
+  <!-- Frosted Apple Sticky Header -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="index.html" class="site-title">Connor Theisen</a>
+      <nav>
+        <a href="index.html" class="active">Bio</a>
+        <a href="lincoln.html">Industrial Automation</a>
+        <a href="winch.html">Overhead I-Beam & Hoist</a>
+        <a href="ewb.html">Agricultural Mechanization</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Hero & Bio Grid -->
+    <section class="bio-hero-grid reveal">
+      <div class="bio-content">
+        <h1 class="portfolio-header">Mechanical Design Portfolio.</h1>
+        <p class="subtitle">
+          <strong>Connor Theisen</strong> — Mechanical engineering student driven by cutting-edge technology, human-centric design, and hands-on prototyping.
+        </p>
+
+        <p>
+          I am a Mechanical Engineering student at Iowa State University (minor in Industrial Technology, Dec 2027) and a <strong>Certified SolidWorks Associate (CSWA)</strong>. I specialize in taking mechanisms from CAD and FEA simulation to physical shop-floor fabrication while balancing performance with fiscal responsibility.
+        </p>
+
+        <ul>
+          <li><strong>CAD &amp; Simulation:</strong> SolidWorks (CSWA), Finite Element Analysis (FEA), AutoCAD, Revit</li>
+          <li><strong>Fabrication &amp; Prototyping:</strong> CNC &amp; Engine Lathes/Mills, 3D Printing (Ultimaker Cura, Bambu Studio), MIG &amp; TIG Welding, and Budget-Driven Prototyping</li>
+          <li><strong>Analysis:</strong> MATLAB, Excel, Classical Structural &amp; Fatigue Design, Field Data Acquisition</li>
+        </ul>
+      </div>
+
+      <!-- Asymmetric Apple Photo Stack -->
+      <div class="bio-photo-stack">
+        <div class="headshot-frame photo-zoom-wrap">
+          <img
+            src="images/headshot.png"
+            alt="Connor Theisen · Iowa State University"
+            data-caption="Connor Theisen · Iowa State University"
+          />
+          <span class="photo-hover-pill">Connor Theisen · ISU</span>
+        </div>
+
+        <div class="subtle-photos">
+          <div class="subtle-photo-card photo-zoom-wrap">
+            <img
+              src="images/museum.png"
+              alt="Visiting Van Gogh's Lilies"
+              class="crop-museum"
+              data-caption="Visiting Van Gogh's <em>Lilies</em>"
+            />
+            <span class="photo-hover-pill">Visiting Van Gogh's <em>Lilies</em></span>
+          </div>
+
+          <div class="subtle-photo-card photo-zoom-wrap">
+            <img
+              src="images/golf.png"
+              alt="On the Golf Course"
+              class="crop-golf"
+              data-caption="On the Golf Course"
+            />
+            <span class="photo-hover-pill">On the Golf Course</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimalist Apple / Cullen Merritt Style Stats Strip -->
+    <section class="stats-wrapper reveal" aria-label="Highlights">
+      <div class="apple-stats-bar">
+        <div class="apple-stat">
+          <span class="apple-stat-number">Dec 2027</span>
+          <span class="apple-stat-desc">Expected graduation in<br />mechanical engineering</span>
+        </div>
+
+        <div class="apple-stat">
+          <span class="apple-stat-number">4</span>
+          <span class="apple-stat-desc">Engineering<br />internships</span>
+        </div>
+
+        <div class="apple-stat">
+          <span class="apple-stat-number">100+</span>
+          <span class="apple-stat-desc">Students taught in<br />ME 3240 manufacturing lab</span>
+          <button
+            type="button"
+            class="stat-more-btn"
+            id="ta-toggle"
+            aria-expanded="false"
+            aria-controls="ta-dropdown"
+          >
+            Click for more information <span class="chevron" aria-hidden="true">▾</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Expandable Apple Bento TA & Equipment Drawer -->
+      <div class="ta-dropdown" id="ta-dropdown" hidden>
+        <div class="ta-dropdown-inner">
+          <div class="ta-header">
+            <p class="ta-role-title">TA for M E 3240 Lab</p>
+            <p class="ta-role-sub">Lessons on:</p>
+          </div>
+
+          <div class="ta-bento-grid">
+            <div class="ta-category-card">
+              <span class="ta-category-label">Machining &amp; Additive</span>
+              <div class="machine-pills">
+                <span class="machine-pill">CNC Lathe</span>
+                <span class="machine-pill">Manual Lathe</span>
+                <span class="machine-pill">CNC Mill</span>
+                <span class="machine-pill">Manual Mill</span>
+                <span class="machine-pill">3D Printer</span>
+              </div>
+            </div>
+
+            <div class="ta-category-card">
+              <span class="ta-category-label">Welding &amp; Casting</span>
+              <div class="machine-pills">
+                <span class="machine-pill">MIG Welding</span>
+                <span class="machine-pill">TIG Welding</span>
+                <span class="machine-pill">Submerged Arc Welding</span>
+                <span class="machine-pill">Casting</span>
+              </div>
+            </div>
+
+            <div class="ta-category-card">
+              <span class="ta-category-label">Metrology &amp; Testing</span>
+              <div class="machine-pills">
+                <span class="machine-pill">CMM</span>
+                <span class="machine-pill">Profilometer</span>
+                <span class="machine-pill">Hardness Testing</span>
+                <span class="machine-pill">Tensile Testing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Projects Bento Grid -->
+    <section class="reveal">
+      <h2>Selected Projects</h2>
+      <div class="project-grid">
+
+        <a href="lincoln.html" class="project-card">
+          <div>
+            <h3>Industrial Automation</h3>
+            <p>Prototyping automated electroplating workflows to boost throughput and operator safety.</p>
+          </div>
+          <span class="card-arrow">Read more →</span>
+        </a>
+
+        <a href="winch.html" class="project-card">
+          <div>
+            <h3>Overhead I-Beam & Hoist</h3>
+            <p>SolidWorks modeling, 100k-cycle fatigue sizing, and FEA validation to lift 1,000 lbs repeatedly.</p>
+          </div>
+          <span class="card-arrow">Read more →</span>
+        </a>
+
+        <a href="ewb.html" class="project-card">
+          <div>
+            <h3>Agricultural Mechanization</h3>
+            <p>Translating field soil data and farmer requirements from Ullo, Ghana into an adjustable 50-lb planter retrofit.</p>
+          </div>
+          <span class="card-arrow">Read more →</span>
+        </a>
+
+      </div>
+    </section>
+  </main>
+
+   <!-- Footer -->
+  <footer>
+    <div class="container footer-cta">
+      <h2>Let's talk.</h2>
+      <p class="muted">Reach me at <strong>cjjtheisen@gmail.com</strong>.</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/connor-theisen-isu27/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+      </div>
+      <p class="copyright">&copy; 2026 Connor Theisen</p>
+    </div>
+  </footer>
+
+  <!-- Click-to-Zoom Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <img id="lightbox-img" src="" alt="" />
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+
+  <script>
+    // Scroll Reveal Observer
+    const revealEls = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+    revealEls.forEach(el => observer.observe(el));
+
+    // ME 3240 TA Dropdown Toggle
+    const taToggle = document.getElementById('ta-toggle');
+    const taDropdown = document.getElementById('ta-dropdown');
+
+    taToggle.addEventListener('click', () => {
+      const isExpanded = taToggle.getAttribute('aria-expanded') === 'true';
+      taToggle.setAttribute('aria-expanded', String(!isExpanded));
+      taDropdown.hidden = isExpanded;
+    });
+
+    // Lightbox Logic (supports HTML captions like <em>Lilies</em>)
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+
+    document.querySelectorAll('.photo-zoom-wrap img, .media-card img').forEach(img => {
+      img.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightboxCaption.innerHTML = img.dataset.caption || img.alt || '';
+        lightbox.classList.add('open');
+        lightbox.setAttribute('aria-hidden', 'false');
+      });
+    });
+
+lightbox.addEventListener('click', () => {
+lightbox.classList.remove('open');
+lightbox.setAttribute('aria-hidden', 'true');
+});
+document.addEventListener('keydown', (e) => {
+if (e.key === 'Escape' && lightbox.classList.contains('open')) {
+lightbox.classList.remove('open');
+lightbox.setAttribute('aria-hidden', 'true');
+}
+});
+  </script>
+
+</body>
+</html>

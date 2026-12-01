@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Industrial Automation · Connor Theisen</title>
+  <link rel="stylesheet" href="style.css?v=9" />
+</head>
+<body>
+
+  <!-- Frosted Apple Sticky Header -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="index.html" class="site-title">Connor Theisen</a>
+      <nav>
+        <a href="index.html">Bio</a>
+        <a href="lincoln.html" class="active">Industrial Automation</a>
+        <a href="winch.html">Overhead I-Beam &amp; Hoist</a>
+        <a href="ewb.html">Agricultural Mechanization</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="hero reveal">
+  <h1>Industrial Automation.</h1>
+  <p class="subtitle">
+    Transitioning a manual chrome-plating line to automated operation through a custom insulated anode connection system, fixturing, and shop-floor prototyping.
+  </p>
+</div>
+</p>
+    </div>
+
+    <div class="meta-bar reveal">
+      <div><strong>Role</strong>Advanced Manufacturing Engineering Intern</div>
+      <div><strong>Process</strong>Electroplating</div>
+      <div><strong>Scope</strong>Fixturing, Racking &amp; Prototyping</div>
+      <div><strong>Core Focus</strong>Operator Safety &amp; Line Efficiency</div>
+    </div>
+
+    <!-- Section 1: Process Automation & Prototype Fabrication -->
+    <section class="split-section reveal">
+      <div>
+        <h2>Process Automation &amp; Fabrication</h2>
+        <p>Worked within a strict project budget to automate a manual chrome-plating line, reducing hazardous-material handling while improving operator safety and throughput.</p>
+        <ul>
+          <li><strong>Operator-Informed Engineering:</strong> Collaborated directly with experienced electroplaters on the shop floor to translate hands-on process knowledge into safe and reliable mechanical fixturing.</li>
+          <li><strong>Multi-Material Rack Build:</strong> Fabricated a full-scale prototype using heavy copper busbars, steel supports, and machined polymer insulators to isolate electrical paths.</li>
+          <li><strong>Safer Operations:</strong> Engineered to remove operators from direct exposure to hazardous plating tanks.</li>
+        </ul>
+      </div>
+      <div class="split-media">
+        <div class="media-card">
+          <div class="photo-zoom-wrap" style="border-radius: 12px;">
+            <img src="images/pallet.png" alt="Full-Scale Electroplating Rack & Busbar Prototype" style="object-fit: cover; max-height: 290px;" />
+            <span class="photo-hover-pill">Full-Scale Anode System Prototype</span>
+          </div>
+          <p class="media-caption">Assembled Prototype Anode Architecture</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: On-Tank Fitment & Line Integration -->
+    <section class="split-section reverse reveal">
+      <div>
+        <h2>On-Tank Fitment &amp; Line Integration</h2>
+        <p>Installed and tested the prototype anode system directly on the production plating tank to validate mechanical clearances, electrical contact seating, and automated hoist alignment.</p>
+        <ul>
+          <li><strong>Self-Centering Contact Saddles:</strong> Validated V-saddle busbar contacts and insulated mounting blocks for repeatable part seating and reliable current transfer.</li>
+          <li><strong>Automated Hoist Alignment:</strong> Verified structural steel lift ears and tank-rim clearances against overhead fixture geometry before production rollout.</li>
+          <li><strong>Budget-Conscious Retrofitting:</strong> Validated compatibility with existing tank structures and line hardware, avoiding costly structural modifications to keep the project within budget.</li>
+
+        </ul>
+      </div>
+      <div class="split-media">
+        <div class="media-card">
+          <div class="photo-zoom-wrap" style="border-radius: 12px;">
+            <img src="images/tank.png" alt="Prototype Installed on Plating Tank for Fit Validation" style="object-fit: cover; object-position: center 55%; max-height: 310px;" />
+            <span class="photo-hover-pill">Prototype Installed on Plating Tank · Fit Validation</span>
+          </div>
+          <p class="media-caption">Tank Fit-Check: V-Saddle Contacts, Busbars &amp; Lift Ears</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="reveal">
+    <div class="container footer-cta">
+      <h2>Let's talk.</h2>
+      <p class="muted">Reach me at <strong style="color: var(--text-main);">cjjtheisen@gmail.com</strong>.</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/connor-theisen-isu27/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+      </div>
+      <div class="copyright">© 2026 Connor Theisen</div>
+    </div>
+  </footer>
+
+  <!-- Click-to-Zoom Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <img id="lightbox-img" src="" alt="" />
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+
+  <script>
+    // Scroll reveal animation
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.01 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Click-to-zoom lightbox
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+
+    document.querySelectorAll('.media-card img').forEach(img => {
+      img.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightboxCaption.textContent = img.alt;
+        lightbox.classList.add('open');
+      });
+    });
+
+    lightbox.addEventListener('click', () => {
+      lightbox.classList.remove('open');
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        lightbox.classList.remove('open');
+      }
+    });
+  </script>
+
+</body>
+</html>

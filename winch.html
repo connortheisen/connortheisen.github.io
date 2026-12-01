@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Overhead I-Beam &amp; Hoist · Connor Theisen</title>
+  <link rel="stylesheet" href="style.css?v=7" />
+</head>
+<body>
+
+  <!-- Frosted Apple Sticky Header -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="index.html" class="site-title">Connor Theisen</a>
+     <nav>
+         <a href="index.html">Bio</a>
+         <a href="lincoln.html">Industrial Automation</a>
+         <a href="winch.html" class="active">Overhead I-Beam & Hoist</a>
+         <a href="ewb.html">Agricultural Mechanization</a>
+     </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="hero reveal">
+      <h1>Overhead I-Beam & Hoist.</h1>
+      <p class="subtitle">SolidWorks design, classical fatigue analysis, and FEA validation to repeatedly raise 1,000 lbs from rest.</p>
+    </div>
+
+    <div class="meta-bar reveal">
+      <div><strong>Course</strong>ME 3250 Machine Design</div>
+      <div><strong>Design Load</strong>1,000 lbs Cyclic (FOS ≥ 1.4)</div>
+      <div><strong>Tools</strong>SolidWorks, FEA Simulation</div>
+      <div><strong>Est. Cost</strong>$3,678.50</div>
+    </div>
+
+    <!-- Section 1: SolidWorks & Hardware -->
+    <section class="split-section reveal">
+      <div>
+        <h2>SolidWorks Modeling & Hardware</h2>
+        <p>Engineered a shop-fabricable overhead lifting system using standard McMaster-Carr components and 3/16" ER70S-6 MIG welds.</p>
+        <ul>
+          <li><strong>S3 × 5.7 Steel I-Beam:</strong> 50" span, ASTM A992/A572 Grade 50 steel (50 kpsi yield), fixed at both ends.</li>
+          <li><strong>Hoist & Rigging:</strong> 1-ton CM Valustar electric chain hoist (FOS 2.2) mounted via a forged 180° pivot hoist ring (FOS 2.76).</li>
+          <li><strong>Drawings & BOM:</strong> Delivered 2-sheet dimensioned SolidWorks assemblies and a full Bill of Materials.</li>
+        </ul>
+      </div>
+      <div class="split-media">
+        <div class="media-card">
+          <div class="photo-zoom-wrap" style="border-radius: 10px;">
+            <img src="images/me3250assembly.png" alt="SolidWorks Final Assembly & Weld Details" />
+            <span class="photo-hover-pill">SolidWorks Final Assembly &amp; Weld Details</span>
+          </div>
+          <p class="media-caption">SolidWorks Final Assembly & Weld Details</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Classical Mechanics & Fatigue -->
+    <section class="split-section reverse reveal">
+      <div>
+        <h2>Classical & Fatigue Analysis</h2>
+        <p>Evaluated the fixed-end beam under a 2,000 lb dynamic design load (12,500 lb·in max moment) across static and 100,000-cycle fatigue failure modes.</p>
+        <ul>
+          <li><strong>Bending & Shear:</strong> 7,506 psi max normal stress (FOS 6.6) and 2,262 psi web shear (FOS 12.75).</li>
+          <li><strong>Weld Strength:</strong> 3/16" peripheral welds verified at 2.35 Factor of Safety.</li>
+          <li><strong>100k-Cycle Fatigue:</strong> 17.74 kpsi Marin endurance limit yielding a 3.18 fatigue FOS.</li>
+        </ul>
+      </div>
+      <div class="split-media media-stack">
+        <div class="media-card">
+          <div class="photo-zoom-wrap" style="border-radius: 10px;">
+            <img src="images/me3250fbd.png" alt="Free Body & Bending Moment Diagrams" />
+            <span class="photo-hover-pill">Free Body &amp; Bending Moment Diagrams</span>
+          </div>
+          <p class="media-caption">FBD & Moment</p>
+        </div>
+        <div class="media-card">
+          <div class="photo-zoom-wrap" style="border-radius: 10px;">
+            <img src="images/me3250strength.png" alt="Normal and Shear Stress Calculations" />
+            <span class="photo-hover-pill">Normal and Shear Stress Calculations</span>
+          </div>
+          <p class="media-caption">Static Stress Calcs</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: FEA Validation -->
+    <section class="split-section reveal">
+      <div>
+        <h2>Finite Element Analysis (FEA)</h2>
+        <p>Validated analytical hand calculations using static structural simulation in SolidWorks.</p>
+        <ul>
+          <li><strong>Peak von Mises Stress:</strong> 15,630 psi at fixed end supports—well below yield strength.</li>
+          <li><strong>Deflection Match:</strong> 0.0205" simulated mid-span deflection closely matched the 0.018" hand calculation.</li>
+          <li><strong>System Safety:</strong> Confirmed a minimum FEA Factor of Safety of 2.32 across the structure.</li>
+        </ul>
+      </div>
+      <div class="split-media">
+        <div class="media-card">
+          <div class="photo-zoom-wrap" style="border-radius: 10px;">
+            <img src="images/me3250feastress.png" alt="SolidWorks FEA von Mises Stress Distribution" />
+            <span class="photo-hover-pill">SolidWorks FEA von Mises Stress Distribution</span>
+          </div>
+          <p class="media-caption">SolidWorks FEA von Mises Stress</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+   <footer class="reveal">
+    <div class="container footer-cta">
+      <h2>Let's talk.</h2>
+      <p class="muted">Reach me at <strong style="color: var(--text-main);">cjjtheisen@gmail.com</strong>.</p>
+      <div class="footer-links">
+        <a href="https://linkedin.com/in/connor-theisen-isu27/" target="_blank">LinkedIn</a>
+        <a href="resume.pdf" target="_blank">Resume (PDF)</a>
+      </div>
+      <div class="copyright">© 2026 Connor Theisen</div>
+    </div>
+  </footer>
+
+  <!-- Click-to-Zoom Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <img id="lightbox-img" src="" alt="" />
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+
+  <script>
+    // Scroll reveal animation
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.01 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Click-to-zoom lightbox
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+
+    document.querySelectorAll('.media-card img').forEach(img => {
+      img.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightboxCaption.textContent = img.alt;
+        lightbox.classList.add('open');
+      });
+    });
+
+    lightbox.addEventListener('click', () => {
+      lightbox.classList.remove('open');
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        lightbox.classList.remove('open');
+      }
+    });
+  </script>
+
+</body>
+</html>
+

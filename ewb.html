@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agricultural Mechanization (EWB) · Connor Theisen</title>
+  <link rel="stylesheet" href="style.css?v=8" />
+</head>
+<body>
+
+    <!-- Frosted Apple Sticky Header -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="index.html" class="site-title">Connor Theisen</a>
+      <nav>
+        <a href="index.html">Bio</a>
+        <a href="lincoln.html">Industrial Automation</a>
+        <a href="winch.html">Overhead I-Beam & Hoist</a>
+        <a href="ewb.html" class="active">Agricultural Mechanization</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="hero reveal">
+      <h1>Agricultural Mechanization.</h1>
+      <p class="subtitle">Translating field soil data and farmer requirements from Ullo, Ghana into affordable, rugged planting systems.</p>
+    </div>
+
+        <div class="meta-bar reveal">
+      <div><strong>Role</strong>AgEWB Lead Engineer</div>
+      <div><strong>Location</strong>Ullo, Ghana (Upper West)</div>
+      <div><strong>Peak Soil Load</strong>4.9 MPa (Before 14–15 cm Hardpan)</div>
+      <div><strong>Cost Target</strong>&lt;1,200 GHC (~$101 USD)</div>
+    </div>
+
+
+    <!-- Section 1: Systems Architecture & Implement Benchmarking -->
+    <section class="split-section reveal">
+      <div>
+        <h2>Systems Architecture &amp; Selection</h2>
+                <p>Working with grassroots NGO Self-Help International (SHI) and local farmers in Ullo to eliminate the 2–3 week tractor tillage bottleneck through implementation of a high-ROI retrofit.</p>
+
+        <ul>
+         <li><strong>Field Benchmarking:</strong> Evaluated SHI’s existing Micromec rolling planter, which has strong farmer adoption but lacks sufficient downforce and structural rigidity.</li>
+<li><strong>Architecture Pivot:</strong> Selected an adjustable 50-lb ballast and frame-reinforcement retrofit for the existing Micromec, preserving familiar workflows while staying far below the 1,200 GHC tractor rental threshold.</li>
+<li><strong>Active Design Phase:</strong> Using empirical soil loads to drive a locally repairable SolidWorks retrofit assembly, utilizing FEA to ensure the existing frame handles the added 50-lb worst-case downforce.</li>
+        </ul>
+      </div>
+      <div class="split-media">
+        <div class="media-card">
+          <div class="photo-zoom-wrap" style="border-radius: 10px;">
+            <img src="images/planter.png" alt="Micromec Rolling Planter Baseline Architecture" />
+            <span class="photo-hover-pill">Micromec Rolling Planter · Baseline Architecture</span>
+          </div>
+          <p class="media-caption">Micromec Rolling Planter · Baseline Platform for 50-lb Retrofit</p>
+        </div>
+      </div>
+    </section>
+
+        <!-- Section 2: Soil Characterization & Boundary Conditions -->
+    <section class="split-section reverse reveal">
+      <div>
+        <h2>Soil Characterization &amp; Field Conditions</h2>
+        <p>Conducted on-site geotechnical and agronomic testing in the Guinea Savanna zone to establish realistic moisture and soil boundary conditions.</p>
+        <ul>
+          <li><strong>Dry vs. Simulated Rainfall:</strong> Tested dry silty topsoil alongside controlled water applications simulating a single early-season rain event.</li>
+          <li><strong>Plot Variations:</strong> Sampled across no-till, homemade biochar-fertilized, and commercial NPK-fertilized plots.</li>
+          <li><strong>Stalk-Base Softening:</strong> Discovered root-zone soil around dried maize stalks remained penetrable even when inter-row wheel tracks exceeded probe limits.</li>
+        </ul>
+      </div>
+      <div class="split-media">
+        <div class="media-card">
+          <div class="photo-zoom-wrap" style="border-radius: 10px;">
+            <img src="images/landscape.png" alt="Guinea Savanna Field Conditions in Ullo, Ghana" style="object-fit: cover; max-height: 290px;" />
+            <span class="photo-hover-pill">Guinea Savanna Field Conditions · Ullo, Ghana</span>
+          </div>
+          <p class="media-caption">Guinea Savanna Field Conditions (Ullo, Ghana)</p>
+        </div>
+      </div>
+    </section>
+
+
+        <!-- Section 3: Penetrologger Data & Downforce Sizing -->
+    <section class="split-section reveal">
+      <div>
+        <h2>Penetrologger Data &amp; Downforce Sizing</h2>
+        <p>Collected Eijkelkamp Penetrologger profiles (60° cone index) to quantify penetrative soil resistance and establish hard downforce specs for tillage and furrow-opening tines.</p>
+        <ul>
+          <li><strong>Hardpan Depth:</strong> Identified a consistent compacted hardpan layer at 14–15 cm below the soil surface (accounting for 2 cm cone tip offset).</li>
+          <li><strong>Peak Soil Resistance:</strong> Measured mean peak pressures of 2.6 MPa (using homemade fertilizer) and 3.4 MPa (standard NPK fertilizer).</li>
+          <li><strong>Statistical Confidence:</strong> Built 95% upper/lower confidence curves across 10-run plot datasets to size frame rigidity and ballast requirements.</li>
+        </ul>
+      </div>
+      <div class="split-media media-stack vertical">
+        <div class="media-card">
+          <div class="photo-zoom-wrap" style="border-radius: 10px;">
+            <img src="images/chart.png" alt="FARMPLOT 1 Pressure vs. Depth 95% Confidence Curve" />
+            <span class="photo-hover-pill">FARMPLOT 1 · 95% Confidence Curve</span>
+          </div>
+          <p class="media-caption">95% Confidence Curve</p>
+        </div>
+        <div class="media-card">
+          <div class="photo-zoom-wrap" style="border-radius: 10px;">
+            <img src="images/rawdata.png" alt="Penetrologger Raw Pressure Matrix (MPa vs. Depth)" />
+            <span class="photo-hover-pill">Penetrologger Raw Data Matrix (MPa)</span>
+          </div>
+          <p class="media-caption">Raw Soil Matrix (MPa)</p>
+        </div>
+      </div>
+    </section>
+        <!-- Systems Engineering Horizontal Timeline -->
+    <section class="vmodel-section reveal">
+      <div class="vmodel-header">
+        <div>
+          <h2>Systems Engineering Roadmap.</h2>
+          <p class="subtitle">Tracing field requirements from Ullo directly into SolidWorks retrofit modeling and structural validation.</p>
+        </div>
+        <div class="vmodel-controls">
+          <button type="button" class="carousel-btn" id="vmodel-prev" aria-label="Previous step">‹</button>
+          <button type="button" class="carousel-btn" id="vmodel-next" aria-label="Next step">›</button>
+        </div>
+      </div>
+
+      <div class="vmodel-track" id="vmodel-track">
+        <!-- 01 -->
+        <div class="vmodel-card">
+          <div class="vmodel-card-top">
+            <span class="vmodel-step-num">01 · Stakeholder Analysis</span>
+            <span class="vmodel-status-pill status-done">Done</span>
+          </div>
+          <div>
+            <h3>Community &amp; SHI Assessment</h3>
+            <p>Conducted farmer focus groups and SHI interviews in Ullo to map labor bottlenecks and rental economics.</p>
+          </div>
+        </div>
+
+        <!-- 02 -->
+        <div class="vmodel-card">
+          <div class="vmodel-card-top">
+            <span class="vmodel-step-num">02 · Requirements</span>
+            <span class="vmodel-status-pill status-done">Done</span>
+          </div>
+          <div>
+            <h3>Penetrologger &amp; Soil Specs</h3>
+            <p>Quantified 14–15 cm hardpan depth and 4.9 MPa peak resistance, establishing a 50-lb downforce target.</p>
+          </div>
+        </div>
+
+        <!-- 03 -->
+        <div class="vmodel-card">
+          <div class="vmodel-card-top">
+            <span class="vmodel-step-num">03 · Concept Gen</span>
+            <span class="vmodel-status-pill status-done">Done</span>
+          </div>
+          <div>
+            <h3>Retrofit Architecture</h3>
+            <p>Evaluated adjustable ballast, frame reinforcement, and seed-spacing constraints for local repairability.</p>
+          </div>
+        </div>
+
+        <!-- 04 -->
+        <div class="vmodel-card">
+          <div class="vmodel-card-top">
+            <span class="vmodel-step-num">04 · Tradespace</span>
+            <span class="vmodel-status-pill status-done">Done</span>
+          </div>
+          <div>
+            <h3>Micromec Retrofit Selection</h3>
+            <p>Selected an adjustable 50-lb add-on kit over an entire new implement to stay under the 1,200 GHC threshold.</p>
+          </div>
+        </div>
+
+        <!-- 05 (Current Phase) -->
+        <div class="vmodel-card active-phase">
+          <div class="vmodel-card-top">
+            <span class="vmodel-step-num">05 · Design &amp; Prototyping</span>
+            <span class="vmodel-status-pill status-active">Current Phase</span>
+          </div>
+          <div>
+            <h3>SolidWorks &amp; FEA Validation</h3>
+            <p>Modeling an adjustable 50-lb ballast attachment and structural reinforcement for the Micromec planter under worst-case soil loads.</p>
+          </div>
+        </div>
+
+        <!-- 06 -->
+        <div class="vmodel-card">
+          <div class="vmodel-card-top">
+            <span class="vmodel-step-num">06 · Integration</span>
+            <span class="vmodel-status-pill status-next">Upcoming</span>
+          </div>
+          <div>
+            <h3>Ullo Fabrication &amp; Fitment</h3>
+            <p>Partnering with SHI and local craftsmen to mount the ballast and reinforcement kit onto existing planters.</p>
+          </div>
+        </div>
+
+        <!-- 07 -->
+        <div class="vmodel-card">
+          <div class="vmodel-card-top">
+            <span class="vmodel-step-num">07 · Verification</span>
+            <span class="vmodel-status-pill status-next">Upcoming</span>
+          </div>
+          <div>
+            <h3>Research Plot Field Trials</h3>
+            <p>Multi-season testing across SHI’s 4-acre research plots to verify soil penetration and seed germination.</p>
+          </div>
+        </div>
+
+        <!-- 08 -->
+        <div class="vmodel-card">
+          <div class="vmodel-card-top">
+            <span class="vmodel-step-num">08 · Commissioning</span>
+            <span class="vmodel-status-pill status-next">Upcoming</span>
+          </div>
+          <div>
+            <h3>Farm Demos &amp; Co-op Rental</h3>
+            <p>Hand-off to Self-Help International for farmer training, demonstrations, and affordable daily rental.</p>
+          </div>
+        </div>
+
+        <!-- 09 -->
+        <div class="vmodel-card">
+          <div class="vmodel-card-top">
+            <span class="vmodel-step-num">09 · Lifecycle</span>
+            <span class="vmodel-status-pill status-next">Upcoming</span>
+          </div>
+          <div>
+            <h3>Co-op Replication &amp; Upkeep</h3>
+            <p>Long-term maintenance and replication by local Ullo craftsmen and SHI cooperative members.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+       <!-- Project Partners Bento Grid -->
+    <section class="partners-section reveal">
+      <h2>Project Partners.</h2>
+
+      <div class="partner-bento-grid">
+        <div class="partner-bento-card">
+          <span class="partner-kicker">Ames, Iowa</span>
+          <div>
+            <h3>Engineers Without Borders</h3>
+            <p>Student design team partnering with Iowa State's Agricultural &amp; Biosystems Engineering department to engineer low-cost, locally repairable planting systems.</p>
+          </div>
+        </div>
+
+               <div class="partner-bento-card">
+          <span class="partner-kicker">Ullo, Ghana</span>
+          <div>
+            <h3>Self-Help International (SHI)</h3>
+            <p>Grassroots NGO managing a 4-acre research farm and 400+ member cooperative in the Upper West Region, facilitating farmer focus groups, field trials, and equipment rental.</p>
+          </div>
+        </div>
+
+
+        <div class="partner-bento-card">
+          <span class="partner-kicker">Kumasi, Ghana</span>
+          <div>
+            <h3>KNUST · EWB</h3>
+            <p>Kwame Nkrumah University of Science and Technology chapter and Agricultural Engineering faculty providing in-country technical advising and penetrologger data collection.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="reveal">
+    <div class="container footer-cta">
+      <h2>Let's talk.</h2>
+      <p class="muted">Reach me at <strong style="color: var(--text-main);">cjjtheisen@gmail.com</strong>.</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/connor-theisen-isu27/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+      </div>
+      <div class="copyright">© 2026 Connor Theisen</div>
+    </div>
+  </footer>
+
+  <!-- Click-to-Zoom Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <img id="lightbox-img" src="" alt="" />
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+
+    <script>
+    // Scroll reveal animation
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.01 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Click-to-zoom lightbox
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+
+    document.querySelectorAll('.media-card img').forEach(img => {
+      img.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightboxCaption.textContent = img.alt;
+        lightbox.classList.add('open');
+      });
+    });
+
+    lightbox.addEventListener('click', () => {
+      lightbox.classList.remove('open');
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        lightbox.classList.remove('open');
+      }
+    });
+
+    // Horizontal V-Model Roadmap Controls & Center on Current Phase
+    const vmodelTrack = document.getElementById('vmodel-track');
+    const activePhaseCard = document.querySelector('.vmodel-card.active-phase');
+
+    if (vmodelTrack && activePhaseCard) {
+      vmodelTrack.style.scrollSnapType = 'none';
+      vmodelTrack.style.scrollBehavior = 'auto';
+      vmodelTrack.scrollLeft =
+        activePhaseCard.offsetLeft -
+        vmodelTrack.offsetLeft -
+        (vmodelTrack.clientWidth / 2) +
+        (activePhaseCard.offsetWidth / 2);
+
+      requestAnimationFrame(() => {
+        vmodelTrack.style.scrollSnapType = 'x mandatory';
+        vmodelTrack.style.scrollBehavior = 'smooth';
+      });
+    }
+
+    const prevBtn = document.getElementById('vmodel-prev');
+    const nextBtn = document.getElementById('vmodel-next');
+
+    if (prevBtn && nextBtn && vmodelTrack) {
+      prevBtn.addEventListener('click', () => {
+        vmodelTrack.scrollBy({ left: -281, behavior: 'smooth' });
+      });
+
+      nextBtn.addEventListener('click', () => {
+        vmodelTrack.scrollBy({ left: 281, behavior: 'smooth' });
+      });
+    }
+  </script>
+
+</body>
+</html>
